@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Vivado project / build output
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/
+*.xpr
+.Xil/
+*.bit
+*.dcp
+webtalk*
+usage_statistics_webtalk.*
+vivado_pid*.zip
+
+# Editors
+.vscode/
+*.swp
+
+# Project report (kept locally, not published)
+*.pdf
+
+# Simulation output
+*.vvp
+*.vcd
